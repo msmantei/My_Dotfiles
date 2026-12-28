@@ -1,24 +1,37 @@
-# My_Dotfiles
-These are the Dotfiles I use on my Arch + Hyprland Setup, plus what you need to install and how to.
+# My Linux Setup
 
-# The Packages 
-You'll need to install some Packges, in order to get everything working. I use the archinstall script whenever I'm installing Arch, so some critical essential Packages might not be here. If you interrested in what I choose in that process, here's a list:
+## My setup
+- OS - Fedora Linux
+- Window Manager - Sway(wm)
+- Shell - Noctalia
 
-*Archinstall Things*:
-Locale: en_GB UTF-8
-Type -> Desktop: Hyprland
-Login Manager: ly
-Audio: pipewire
-Firewall: ufw
-Printer Service: YES
-...
-Timzone, Keyboard Layout, User Account, Passwords are your choice.
+## Essential GUI apps
+- Web Browser - helium
+- File Manager - dolphin
+- Launcher - rofi
+- Terminal Emulator - kitty
+- Markdown Editor - ghostwriter
+- Screenshots - flameshot
+- Music - spotify
+- Office - onlyoffice
+- Media (local) - vlc
+- Background Sounds - blanket
+- Pomadora Timer - solanum
 
-*Pacman Stuff*:
-kitty dolphin firefox dunst xdg-desktop-portal-hyprland wl-clipboard git --needed btop curl vim nano vlc audacity blanket
+## Essential CLI apps
+- Text/Code editor - vim
+- System monitor - btop
+- File manager - superfile(spf)
+- archive managment - 7zip
+- paritioning disks - cfdisk
+- writing iso's - dd
 
-*Github Stuff*:
-paru
+## other GUI apps
+- File Sharing - LocalSend
+- audio editing - audacity
+- flashing rpi-os - rpi-imager
+- webcam tester - cheese
+- gtk theme manager - nwg-look
 
-*AUR Stuff*:
-onlyoffice-bin vscodium-bin hyprmod qview
+If you want my setup you shall copy all folders exept the "walls" folder provided into ~/.config/.
+Have a lovely day, night or whatever!
