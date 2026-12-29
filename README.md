@@ -1,3 +1,4 @@
+![Uploading screenshot.png…]()
 # My Linux Setup
 
 ## My setup
