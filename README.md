@@ -1,4 +1,4 @@
-![Uploading screenshot.png…]()
+<img width="1919" height="1079" alt="screenshot" src="https://github.com/user-attachments/assets/8890498a-e3d0-4b2e-bead-d97384b235eb" />
 # My Linux Setup
 
 ## My setup
